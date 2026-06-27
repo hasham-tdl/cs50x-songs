@@ -1,0 +1,1 @@
+I was able to do it with relative ease, sometimes needed help with keywords and their use but that was handled well by cs50 duck.
